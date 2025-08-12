@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gadget Lab - Contact</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo">Gadget Lab</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="contact-page">
+      <h2>Contact Us</h2>
+      <form class="contact-form" id="contactForm" onsubmit="return false;">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your full name" required />
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="your@email.com" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+        <button type="submit" class="checkout-btn">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <p><strong>Email:</strong> contact@gadgetlab.com</p>
+        <p><strong>Phone:</strong> +44 1234 567890</p>
+        <p><strong>Address:</strong> 123 Tech Street, London, UK</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
